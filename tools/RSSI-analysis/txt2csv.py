@@ -20,8 +20,8 @@ Despues ejecuta rssi_analysis.py como siempre.
 """
 
 # ========================= CONFIGURACION =========================
-CARPETA_TXT    = "logs_txt/22112026_ext"   # carpeta (junto a este script) con los .txt copiados de la VM
-CARPETA_DATOS  = "logs_csv/22112026_ext"      # carpeta donde se escriben los CSV (la que lee rssi_analysis.py)
+CARPETA_TXT    = "logs_txt/29112026_ext"   # carpeta (junto a este script) con los .txt copiados de la VM
+CARPETA_DATOS  = "logs_CSV/29112026_ext"      # carpeta donde se escriben los CSV (la que lee rssi_analysis.py)
 # =================================================================
 
 import csv
@@ -58,6 +58,15 @@ def leer_texto(ruta):
             cod = "latin-1"
 
     texto = datos.decode(cod, errors="ignore")
+
+    # Caso especial: un editor abrio el texto como UTF-16 y lo volvio a guardar,
+    # asi que cada pareja de letras se ha convertido en un caracter chino
+    # ("RA" -> "䅒"). Se deshace volviendo a los bytes originales.
+    raros = sum(1 for c in texto if 0x3400 <= ord(c) <= 0x9FFF)
+    if "RAW," not in texto and raros > len(texto) // 4:
+        texto = texto.encode("utf-16-le", errors="surrogatepass").decode("latin-1")
+        cod += " (reparado: guardado como UTF-16 por error)"
+
     # Quita caracteres de control y basura (se conservan los saltos de linea)
     texto = "".join(c for c in texto if c in "\r\n\t" or (32 <= ord(c) < 127))
     return texto, cod

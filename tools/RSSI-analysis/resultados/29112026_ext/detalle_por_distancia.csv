@@ -1,0 +1,96 @@
+estimador,calibracion,distancia_real_m,distancia_media_estimada_m,desv_tipica_m,sesgo_m,error_relativo_medio_pct,n_ventanas
+media,firmware,0.5,0.081,0.024,-0.419,83.7,65
+media,firmware,1.5,0.219,0.079,-1.281,85.4,42
+media,firmware,3.0,0.291,0.038,-2.709,90.3,73
+media,firmware,5.0,0.586,0.197,-4.414,88.3,51
+media,firmware,7.0,2.301,1.06,-4.699,67.1,28
+media,firmware,10.0,1.618,0.596,-8.382,83.8,43
+media,firmware,15.0,2.116,0.545,-12.884,85.9,29
+media,MC validacion,0.5,0.735,0.184,0.235,47.0,65
+media,MC validacion,1.5,1.532,0.533,0.032,26.2,42
+media,MC validacion,3.0,1.879,0.237,-1.121,37.5,73
+media,MC validacion,5.0,3.804,1.218,-1.196,29.8,51
+media,MC validacion,7.0,18.503,8.771,11.503,164.3,28
+media,MC validacion,10.0,10.589,3.756,0.589,29.8,43
+media,MC validacion,15.0,12.891,3.095,-2.109,20.7,29
+media,tabla validacion,1.5,2.018,0.858,0.518,47.5,42
+media,tabla validacion,3.0,2.267,0.364,-0.733,25.6,73
+media,tabla validacion,5.0,4.968,1.193,-0.032,20.8,51
+media,tabla validacion,7.0,12.561,2.058,5.561,79.4,28
+media,tabla validacion,10.0,9.723,2.359,-0.277,20.8,43
+mediana,firmware,0.5,0.082,0.031,-0.418,83.6,65
+mediana,firmware,1.5,0.22,0.086,-1.28,85.3,42
+mediana,firmware,3.0,0.29,0.036,-2.71,90.3,73
+mediana,firmware,5.0,0.584,0.206,-4.416,88.3,51
+mediana,firmware,7.0,2.32,1.124,-4.68,66.9,28
+mediana,firmware,10.0,1.528,0.544,-8.472,84.7,43
+mediana,firmware,15.0,2.089,0.515,-12.911,86.1,29
+mediana,MC validacion,0.5,0.735,0.234,0.235,47.0,65
+mediana,MC validacion,1.5,1.544,0.588,0.044,28.8,42
+mediana,MC validacion,3.0,1.889,0.231,-1.111,37.0,73
+mediana,MC validacion,5.0,3.835,1.294,-1.165,31.6,51
+mediana,MC validacion,7.0,19.253,9.693,12.253,175.0,28
+mediana,MC validacion,10.0,10.098,3.473,0.098,26.5,43
+mediana,MC validacion,15.0,13.081,3.045,-1.919,20.4,29
+mediana,tabla validacion,1.5,2.023,0.919,0.523,48.5,42
+mediana,tabla validacion,3.0,2.276,0.35,-0.724,25.1,73
+mediana,tabla validacion,5.0,5.041,1.301,0.041,22.0,51
+mediana,tabla validacion,7.0,12.702,2.084,5.702,81.5,28
+mediana,tabla validacion,10.0,10.145,2.519,0.145,22.1,43
+media recortada,firmware,0.5,0.081,0.024,-0.419,83.8,65
+media recortada,firmware,1.5,0.218,0.078,-1.282,85.5,42
+media recortada,firmware,3.0,0.291,0.038,-2.709,90.3,73
+media recortada,firmware,5.0,0.585,0.196,-4.415,88.3,51
+media recortada,firmware,7.0,2.304,1.078,-4.696,67.1,28
+media recortada,firmware,10.0,1.59,0.583,-8.41,84.1,43
+media recortada,firmware,15.0,2.107,0.518,-12.893,86.0,29
+media recortada,MC validacion,0.5,0.735,0.186,0.235,46.9,65
+media recortada,MC validacion,1.5,1.526,0.526,0.026,26.1,42
+media recortada,MC validacion,3.0,1.886,0.239,-1.114,37.3,73
+media recortada,MC validacion,5.0,3.809,1.216,-1.191,29.9,51
+media recortada,MC validacion,7.0,18.682,9.012,11.682,166.9,28
+media recortada,MC validacion,10.0,10.437,3.685,0.437,29.1,43
+media recortada,MC validacion,15.0,12.94,2.977,-2.06,20.2,29
+media recortada,tabla validacion,1.5,2.007,0.85,0.507,47.0,42
+media recortada,tabla validacion,3.0,2.279,0.367,-0.721,25.2,73
+media recortada,tabla validacion,5.0,4.983,1.202,-0.017,20.9,51
+media recortada,tabla validacion,7.0,12.606,2.062,5.606,80.1,28
+media recortada,tabla validacion,10.0,9.763,2.429,-0.237,21.6,43
+Kalman,firmware,0.5,0.082,0.03,-0.418,83.7,65
+Kalman,firmware,1.5,0.218,0.086,-1.282,85.5,42
+Kalman,firmware,3.0,0.292,0.055,-2.708,90.3,73
+Kalman,firmware,5.0,0.598,0.236,-4.402,88.0,51
+Kalman,firmware,7.0,2.363,1.236,-4.637,66.2,28
+Kalman,firmware,10.0,1.623,0.669,-8.377,83.8,43
+Kalman,firmware,15.0,2.251,1.123,-12.749,85.0,29
+Kalman,MC validacion,0.5,0.746,0.222,0.246,49.2,65
+Kalman,MC validacion,1.5,1.523,0.575,0.023,25.8,42
+Kalman,MC validacion,3.0,1.89,0.345,-1.11,38.2,73
+Kalman,MC validacion,5.0,3.871,1.441,-1.129,33.5,51
+Kalman,MC validacion,7.0,18.852,10.099,11.852,169.3,28
+Kalman,MC validacion,10.0,10.485,4.126,0.485,31.7,43
+Kalman,MC validacion,15.0,13.63,6.168,-1.37,26.9,29
+Kalman,tabla validacion,1.5,1.985,0.878,0.485,44.2,42
+Kalman,tabla validacion,3.0,2.286,0.496,-0.714,26.3,73
+Kalman,tabla validacion,5.0,5.047,1.409,0.047,23.3,51
+Kalman,tabla validacion,7.0,12.46,2.42,5.46,78.0,28
+Kalman,tabla validacion,10.0,10.037,2.742,0.037,23.0,43
+filtro LQI,firmware,0.5,0.081,0.024,-0.419,83.8,65
+filtro LQI,firmware,1.5,0.219,0.079,-1.281,85.4,42
+filtro LQI,firmware,3.0,0.29,0.037,-2.71,90.3,73
+filtro LQI,firmware,5.0,0.586,0.198,-4.414,88.3,51
+filtro LQI,firmware,7.0,2.302,1.072,-4.698,67.1,28
+filtro LQI,firmware,10.0,1.575,0.555,-8.425,84.3,43
+filtro LQI,firmware,15.0,2.087,0.453,-12.913,86.1,29
+filtro LQI,MC validacion,0.5,0.731,0.184,0.231,46.3,65
+filtro LQI,MC validacion,1.5,1.53,0.532,0.03,26.1,42
+filtro LQI,MC validacion,3.0,1.884,0.237,-1.116,37.3,73
+filtro LQI,MC validacion,5.0,3.82,1.23,-1.18,29.8,51
+filtro LQI,MC validacion,7.0,18.759,9.036,11.759,168.0,28
+filtro LQI,MC validacion,10.0,10.345,3.515,0.345,28.2,43
+filtro LQI,MC validacion,15.0,12.855,2.619,-2.145,19.2,29
+filtro LQI,tabla validacion,1.5,2.014,0.855,0.514,47.1,42
+filtro LQI,tabla validacion,3.0,2.271,0.361,-0.729,25.5,73
+filtro LQI,tabla validacion,5.0,5.002,1.22,0.002,21.1,51
+filtro LQI,tabla validacion,7.0,12.801,1.993,5.801,82.9,28
+filtro LQI,tabla validacion,10.0,10.087,2.527,0.087,22.2,43
