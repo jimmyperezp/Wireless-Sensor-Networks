@@ -40,15 +40,15 @@ Requiere: numpy y matplotlib  (pip install numpy matplotlib)
 """
 
 # ========================= CONFIGURACION =========================
-CARPETA_DATOS       = "logs_csv/29112026_ext"        # donde estan los CSV de rssi_logger.py
-CARPETA_RESULTADOS  = "resultados/29112026_ext"   # donde se guardan tablas y graficas
+CARPETA_DATOS       = "logs_csv/06122026_ext"        # donde estan los CSV de rssi_logger.py
+CARPETA_RESULTADOS  = "resultados/06122026_ext"   # donde se guardan tablas y graficas
 WINDOW_SIZE         = 50             # muestras por estimacion (igual que en server.c)
 
 # Parametros que tiene ahora mismo server.c (para compararlos)
 RSSI_REF_FIRMWARE   = -51.6          # dBm a 1 m
 N_FIRMWARE          = 1.88
 
-DOS_PUNTOS          = (1.0, 3.0)     # distancias para la calibracion de 2 puntos (m)
+DOS_PUNTOS          = (2.0, 10.0)     # distancias para la calibracion de 2 puntos (m)
 RECORTE             = 0.10           # fraccion descartada por cada lado en la media recortada
 
 KALMAN_Q            = 0.01           # ruido de proceso (dB^2): cuanto puede cambiar el RSSI real entre muestras

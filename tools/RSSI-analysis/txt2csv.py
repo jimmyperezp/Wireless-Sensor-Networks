@@ -20,8 +20,8 @@ Despues ejecuta rssi_analysis.py como siempre.
 """
 
 # ========================= CONFIGURACION =========================
-CARPETA_TXT    = "logs_txt/29112026_ext"   # carpeta (junto a este script) con los .txt copiados de la VM
-CARPETA_DATOS  = "logs_CSV/29112026_ext"      # carpeta donde se escriben los CSV (la que lee rssi_analysis.py)
+CARPETA_TXT    = "logs_txt/06122026_ext"   # carpeta (junto a este script) con los .txt copiados de la VM
+CARPETA_DATOS  = "logs_CSV/06122026_ext"      # carpeta donde se escriben los CSV (la que lee rssi_analysis.py)
 # =================================================================
 
 import csv

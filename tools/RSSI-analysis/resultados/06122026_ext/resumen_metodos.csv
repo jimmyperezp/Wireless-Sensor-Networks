@@ -1,0 +1,21 @@
+estimador,calibracion,distancias_evaluadas,MAE_m,RMSE_m,error_relativo_medio_pct,error_relativo_mediana_pct,error_relativo_p90_pct
+media,firmware,0.5 1 2 4 6 10 15,1.568,3.532,25.4,14.3,59.5
+media,2 puntos,0.5 1 4 6 15,2.367,3.409,55.5,42.7,109.2
+media,MC validacion,0.5 1 2 4 6 10 15,2.154,4.97,38.0,23.7,87.0
+media,tabla validacion,1 2 4 6 10,1.287,2.055,22.3,19.9,50.0
+mediana,firmware,0.5 1 2 4 6 10 15,1.563,3.507,25.3,14.3,64.4
+mediana,2 puntos,0.5 1 4 6 15,2.341,3.371,55.1,42.4,108.7
+mediana,MC validacion,0.5 1 2 4 6 10 15,2.128,4.892,37.8,23.5,92.6
+mediana,tabla validacion,1 2 4 6 10,1.269,2.039,22.0,19.9,50.0
+media recortada,firmware,0.5 1 2 4 6 10 15,1.568,3.537,25.4,14.3,59.7
+media recortada,2 puntos,0.5 1 4 6 15,2.358,3.396,55.4,42.6,109.1
+media recortada,MC validacion,0.5 1 2 4 6 10 15,2.148,4.955,38.0,23.6,87.4
+media recortada,tabla validacion,1 2 4 6 10,1.279,2.047,22.2,19.9,50.0
+Kalman,firmware,0.5 1 2 4 6 10 15,1.592,3.584,25.4,14.3,64.4
+Kalman,2 puntos,0.5 1 4 6 15,2.383,3.438,55.4,43.1,109.8
+Kalman,MC validacion,0.5 1 2 4 6 10 15,2.186,5.0,37.9,23.4,92.3
+Kalman,tabla validacion,1 2 4 6 10,1.314,2.091,23.0,20.3,50.0
+filtro LQI,firmware,0.5 1 2 4 6 10 15,1.573,3.546,25.4,14.3,59.6
+filtro LQI,2 puntos,0.5 1 4 6 15,2.368,3.411,55.6,42.7,109.3
+filtro LQI,MC validacion,0.5 1 2 4 6 10 15,2.16,4.987,38.2,23.7,87.2
+filtro LQI,tabla validacion,1 2 4 6 10,1.288,2.056,22.4,19.9,50.0
